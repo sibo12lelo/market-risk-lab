@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: market-risk-lab
+Version: 0.1.0
+Summary: Monte Carlo portfolio risk simulation engine
+Requires-Python: >=3.11
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: pandas
+Requires-Dist: streamlit
+Requires-Dist: plotly
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
