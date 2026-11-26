@@ -1,6 +1,6 @@
 # Market Risk Lab
 
-Market Risk Lab simulates correlated asset prices and summarizes the resulting portfolio loss distribution. The calculation engine lives in src/market_risk; the Streamlit dashboard calls that engine for simulation, valuation, and risk metrics.
+Market Risk Lab simulates correlated asset prices and summarizes the resulting portfolio loss distribution. The calculation engine is stored in src/market_risk; the Streamlit dashboard calls that engine for simulation, valuation, and risk metrics.
 
 ## Run the dashboard
 
