@@ -20,7 +20,10 @@ The dashboard lets you set asset prices, unit positions or target portfolio weig
 
 For each asset, the engine uses the exact terminal-price solution for geometric Brownian motion:
 
-S(T) = S(0) × exp((μ − σ²/2)T + σ√T Z)
+$$
+S(T) = S(0) \exp\left(\left(\mu - \frac{\sigma^2}{2}\right)T + \sigma\sqrt{T} Z\right)
+$$
+
 
 Here, μ is the annual expected return, σ is annual volatility, T is the horizon in years, and the vector of standard-normal shocks Z uses the entered correlation matrix. The matrix must be symmetric, have ones on its diagonal, and be positive definite because the simulation applies a Cholesky transformation.
 
